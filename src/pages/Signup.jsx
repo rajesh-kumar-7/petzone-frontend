@@ -1,6 +1,8 @@
 import React, { useState } from 'react'
 import Input from '../components/Input'
 import Button from '../components/Button'
+import { Link, useNavigate } from "react-router-dom";
+
 import axios from 'axios'
 import {useNavigate} from "react-router-dom"
 import { toast, Bounce } from 'react-toastify'
@@ -50,7 +52,10 @@ transition: Bounce,
         }} />
         <Button text="Sign up" className="hover:bg-yellow-600  hover:text-white hover:cursor-pointer w-fit  rounded-lg text-1xl bg-yellow-300 p-3 text-black font-bold0" type ="submit"/>
 
-        <a href="/signin"> already have an account?</a>
+        <Link to="/signin" className="text-white underline mt-2">
+  Already have an account?
+</Link>
+
         </form>
         
     </div>
