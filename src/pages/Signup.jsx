@@ -4,7 +4,6 @@ import Button from '../components/Button'
 import { Link, useNavigate } from "react-router-dom";
 
 import axios from 'axios'
-import {useNavigate} from "react-router-dom"
 import { toast, Bounce } from 'react-toastify'
 import api from '../api/axios'
 
